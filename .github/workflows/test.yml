@@ -1,0 +1,23 @@
+name: Test
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the sanity check reads the file on main
+      - uses: astral-sh/setup-uv@v5
+      - run: uv run pytest
+      - name: Compare the registry with the one on main
+        if: github.event_name == 'pull_request'
+        run: |
+          if git cat-file -e origin/main:data/v1/registry.json 2>/dev/null; then
+            git show origin/main:data/v1/registry.json > "$RUNNER_TEMP/old.json"
+            uv run python -m registry.check "$RUNNER_TEMP/old.json" data/v1/registry.json
+          fi

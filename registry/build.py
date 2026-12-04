@@ -1,4 +1,4 @@
-"""Build dist/v1/registry.json: run the adapters, merge, write.
+"""Build data/v1/registry.json: run the adapters, merge, write.
 
 Usage: python -m registry.build
 """
@@ -10,7 +10,8 @@ from pathlib import Path
 
 from registry.merge import ROOT, merge, read_overrides
 
-OUTPUT = ROOT / "dist" / "v1" / "registry.json"
+# Committed: a change in the sources shows up as a diff to review.
+OUTPUT = ROOT / "data" / "v1" / "registry.json"
 
 
 def dump(collection: dict) -> str:

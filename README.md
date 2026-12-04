@@ -14,9 +14,24 @@ per deployment (a radar at a place for a period), read by the
   `51`, `null` and `["a"]` keep their type; anything else is text.
 - `registry/merge.py`: combines the adapters, applies the corrections, sorts,
   and checks the result against `schema/registry.schema.json`.
-- `registry/build.py`: runs it all and writes `dist/v1/registry.json`.
+- `registry/build.py`: runs it all and writes `data/v1/registry.json`.
+- `registry/check.py`: compares a new output with the previous one and reports
+  changes that look like a mistake in a source.
 
-The output is deterministic: the same sources give the same file.
+The output is committed, and deterministic: the same sources give the same
+file, so a change in a source shows up as a diff in a pull request.
+
+## Sanity checks
+
+On a pull request that changes `data/v1/registry.json`, the new file is
+compared with the one on `main`. The check fails when:
+
+- more than 5 deployments disappeared,
+- a deployment moved by more than 1 km,
+- a deployment changed country.
+
+The limits are constants at the top of `registry/check.py`. A failing check is
+a request to look, not a verdict: when the change is real, merge anyway.
 
 ## Sources
 
@@ -34,6 +49,7 @@ With [uv](https://docs.astral.sh/uv/):
 ```
 uv run python -m registry.build
 uv run pytest
+uv run python -m registry.check old.json data/v1/registry.json
 ```
 
 The tests run on a saved sample of each source (`tests/data/`), never on the

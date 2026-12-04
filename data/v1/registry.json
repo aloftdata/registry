@@ -1,0 +1,6874 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          5.4054,
+          51.0702
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6475"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 144,
+        "band": "C",
+        "beamwidth": 0.948,
+        "country": "Belgium",
+        "datasets": [],
+        "deployment_id": "behel-1",
+        "elevation": 74,
+        "end": null,
+        "frequency": 5.588,
+        "gain": 43,
+        "location": "Helchteren",
+        "max_range": 200,
+        "polarization": "dual",
+        "radar_id": "behel",
+        "source": "opera",
+        "start": "2018",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          3.0641,
+          51.1919
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6410"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 50,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Belgium",
+        "datasets": [],
+        "deployment_id": "bejab-1",
+        "elevation": 4,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 45,
+        "location": "Jabbeke",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "bejab",
+        "source": "opera",
+        "start": "2012",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.5044,
+          49.9135
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6477"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 585,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Belgium",
+        "datasets": [],
+        "deployment_id": "bewid-1",
+        "elevation": 538,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Wideumont",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "bewid",
+        "source": "opera",
+        "start": "2001",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.4579,
+          50.9054
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6451"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 73,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Belgium",
+        "datasets": [],
+        "deployment_id": "bezav-1",
+        "elevation": 32,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 43.9,
+        "location": "Zaventem",
+        "max_range": 240,
+        "polarization": "single",
+        "radar_id": "bezav",
+        "source": "opera",
+        "start": "2003",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.512,
+          47.2843
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6661"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 938,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Switzerland",
+        "datasets": [],
+        "deployment_id": "chalb-1",
+        "elevation": 938,
+        "end": null,
+        "frequency": 5.45,
+        "gain": 45,
+        "location": "Albis",
+        "max_range": 246,
+        "polarization": "dual",
+        "radar_id": "chalb",
+        "source": "opera",
+        "start": "1994",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          6.0994,
+          46.4251
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6699"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 1682,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Switzerland",
+        "datasets": [],
+        "deployment_id": "chdol-1",
+        "elevation": 1682,
+        "end": null,
+        "frequency": 5.43,
+        "gain": 45,
+        "location": "La Dole",
+        "max_range": 246,
+        "polarization": "dual",
+        "radar_id": "chdol",
+        "source": "opera",
+        "start": "1995",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.8332,
+          46.0408
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6768"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 1626,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Switzerland",
+        "datasets": [],
+        "deployment_id": "chlem-1",
+        "elevation": 1626,
+        "end": null,
+        "frequency": 5.455,
+        "gain": 45,
+        "location": "Monte Lema",
+        "max_range": 246,
+        "polarization": "dual",
+        "radar_id": "chlem",
+        "source": "opera",
+        "start": "1993",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          7.4866,
+          46.3706
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6726"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 2937,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Switzerland",
+        "datasets": [],
+        "deployment_id": "chppm-1",
+        "elevation": 2937,
+        "end": null,
+        "frequency": 5.468,
+        "gain": 45,
+        "location": "Plaine Morte",
+        "max_range": 246,
+        "polarization": "dual",
+        "radar_id": "chppm",
+        "source": "opera",
+        "start": "2013",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          9.7945,
+          46.835
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6776"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 2850,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Switzerland",
+        "datasets": [],
+        "deployment_id": "chwei-1",
+        "elevation": 2850,
+        "end": null,
+        "frequency": 5.433,
+        "gain": 45,
+        "location": "Weissfluhgipfel",
+        "max_range": 246,
+        "polarization": "dual",
+        "radar_id": "chwei",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          13.8178,
+          49.6583
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "11480"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 916,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Czechia",
+        "datasets": [],
+        "deployment_id": "czbrd-1",
+        "elevation": 860,
+        "end": null,
+        "frequency": 5.63,
+        "gain": 46,
+        "location": "Brdy-Praha",
+        "max_range": 260,
+        "polarization": "dual",
+        "radar_id": "czbrd",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          16.7885,
+          49.5011
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "11718"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 767,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Czechia",
+        "datasets": [],
+        "deployment_id": "czska-1",
+        "elevation": 730,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 46,
+        "location": "Skalky",
+        "max_range": 260,
+        "polarization": "dual",
+        "radar_id": "czska",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          6.7482,
+          53.564
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10103"
+        ],
+        "antenna_diameter": 2.4,
+        "antenna_height": 36.2,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "deasb-1",
+        "elevation": 4,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45.3,
+        "location": "Isle of Borkum",
+        "max_range": 180,
+        "polarization": "single",
+        "radar_id": "deasb",
+        "source": "opera",
+        "start": "2018",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          10.0468,
+          54.0043
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10132"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 124.6,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "deboo-1",
+        "elevation": 92,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Boostedt",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "deboo",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          13.7686,
+          51.1246
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10488"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 263.4,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "dedrs-1",
+        "elevation": 225,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Dresden",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "dedrs",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.4028,
+          49.5407
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10780"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 799.1,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "deeis-1",
+        "elevation": 771,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Eisberg",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "deeis",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          7.0237,
+          53.3387
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10204"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 58,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "deemd-1",
+        "elevation": 2,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.5,
+        "location": "Emden",
+        "max_range": 180,
+        "polarization": "single",
+        "radar_id": "deemd",
+        "source": "opera",
+        "start": "1994",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          6.9669,
+          51.4055
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10410"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 185.1,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "deess-1",
+        "elevation": 152,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Essen",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "deess",
+        "source": "opera",
+        "start": "2012",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.0039,
+          47.8736
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10908"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 1516.1,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "defbg-1",
+        "elevation": 1495,
+        "end": null,
+        "frequency": 5.67,
+        "gain": 45,
+        "location": "Feldberg",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "defbg",
+        "source": "opera",
+        "start": "2013",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.802,
+          51.3112
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10440"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 627.9,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "defld-1",
+        "elevation": 530,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Flechtdorf",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "defld",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          9.6945,
+          52.46
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10339"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 97.8,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "dehnr-1",
+        "elevation": 51,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Hannover",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "dehnr",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.1017,
+          48.1747
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10873"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 677.8,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "deisn-1",
+        "elevation": 630,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Isen/München",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "deisn",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          10.2192,
+          48.0421
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10950"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 724.4,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "demem-1",
+        "elevation": 667,
+        "end": null,
+        "frequency": 5.63,
+        "gain": 45,
+        "location": "Memmingen",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "demem",
+        "source": "opera",
+        "start": "2013",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          11.1351,
+          50.5001
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10557"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 879.6,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "deneu-1",
+        "elevation": 846,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Neuhaus",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "deneu",
+        "source": "opera",
+        "start": "2012",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          6.5483,
+          50.1097
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10605"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 585.8,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "denhb-1",
+        "elevation": 552,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Neuheilenbach",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "denhb",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.7129,
+          49.9847
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10629"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 245.8,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "deoft-1",
+        "elevation": 198,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Offenthal",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "deoft",
+        "source": "opera",
+        "start": "2011",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          13.858,
+          52.6486
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10392"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 193.9,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "depro-1",
+        "elevation": 136,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Protzel/Berlin",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "depro",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.058,
+          54.1757
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10169"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 37.1,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "deros-1",
+        "elevation": 1,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Rostock",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "deros",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          9.7828,
+          48.5853
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10832"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 767.6,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "detur-1",
+        "elevation": 733,
+        "end": null,
+        "frequency": 5.6,
+        "gain": 45,
+        "location": "Tuerkheim",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "detur",
+        "source": "opera",
+        "start": "2013",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          11.1761,
+          52.1601
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "10356"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 185.2,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Germany",
+        "datasets": [],
+        "deployment_id": "deumd-1",
+        "elevation": 159,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.5,
+        "location": "Ummendorf",
+        "max_range": 180,
+        "polarization": "dual",
+        "radar_id": "deumd",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          14.8875,
+          55.1127
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6194"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 171,
+        "band": "C",
+        "beamwidth": 0.94,
+        "country": "Denmark",
+        "datasets": [],
+        "deployment_id": "dkbor-1",
+        "elevation": 162,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Bornholm",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "dkbor",
+        "source": "opera",
+        "start": "2007",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.552,
+          55.1731
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6096"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 15,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Denmark",
+        "datasets": [],
+        "deployment_id": "dkrom-1",
+        "elevation": 5,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Römö",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "dkrom",
+        "source": "opera",
+        "start": "2017",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          10.5853,
+          55.8119
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6133"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 48,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Denmark",
+        "datasets": [],
+        "deployment_id": "dksam-1",
+        "elevation": 28,
+        "end": null,
+        "frequency": 5.611,
+        "gain": 45,
+        "location": "Samsø",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "dksam",
+        "source": "opera",
+        "start": "2024",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          10.1365,
+          57.4893
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6036"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 109,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Denmark",
+        "datasets": [],
+        "deployment_id": "dksin-1",
+        "elevation": 104,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Sindal",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "dksin",
+        "source": "opera",
+        "start": "2017",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.4493,
+          55.3262
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6177"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 53,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Denmark",
+        "datasets": [],
+        "deployment_id": "dkste-1",
+        "elevation": 42,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Stevns",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "dkste",
+        "source": "opera",
+        "start": "2017",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          10.0246,
+          56.024
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6103"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 142,
+        "band": "C",
+        "beamwidth": 0.895,
+        "country": "Denmark",
+        "datasets": [],
+        "deployment_id": "dkvir-1",
+        "elevation": 142,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Virring",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "dkvir",
+        "source": "opera",
+        "start": "2008",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.6021,
+          59.3971
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "26038"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 70,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Estonia",
+        "datasets": [],
+        "deployment_id": "eehar-1",
+        "elevation": 32.7,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Harku",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "eehar",
+        "source": "opera",
+        "start": "2000",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.5187,
+          58.4823
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "26232"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 157,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Estonia",
+        "datasets": [],
+        "deployment_id": "eesur-1",
+        "elevation": 130,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Sürgavere",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "eesur",
+        "source": "opera",
+        "start": "2008",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -4.6593,
+          36.6134
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8475"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 1159,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esahr-1",
+        "elevation": 1146,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Alhaurin el Grande (Malaga)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "esahr",
+        "source": "opera",
+        "start": "1999",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -3.7539,
+          38.9469
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8349"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 650,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esamg-1",
+        "elevation": 624,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Almagro (Ciudad Real)",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "esamg",
+        "source": "opera",
+        "start": "2025",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -15.6145,
+          28.0189
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "60028"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 1777,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esatn-1",
+        "elevation": 1764,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Artenara (Gran Canaria)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "esatn",
+        "source": "opera",
+        "start": "1999",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -4.6021,
+          41.9959
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8072"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 897,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esatp-1",
+        "elevation": 876,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Autilla Pino (Palencia)",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "esatp",
+        "source": "opera",
+        "start": "2026",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -16.8238,
+          28.3109
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "60017"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 1367,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esbnv-1",
+        "elevation": 1342,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Buenavista del Norte (Tenerife)",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "esbnv",
+        "source": "opera",
+        "start": "2025",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -8.5269,
+          43.169
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8007"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 640,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esccd-1",
+        "elevation": 592,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Cerceda ( La Coruna)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "esccd",
+        "source": "opera",
+        "start": "1991",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.3331,
+          37.6887
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8386"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 531,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esclg-1",
+        "elevation": 519,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Castillo las Guardas (Sevilla)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "esclg",
+        "source": "opera",
+        "start": "1998",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -0.25102,
+          39.1763
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8289"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 241,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "escll-1",
+        "elevation": 229,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 44.9,
+        "location": "Cullera (Valencia)",
+        "max_range": 240,
+        "polarization": "single",
+        "radar_id": "escll",
+        "source": "opera",
+        "start": "1998",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -1.1897,
+          38.2644
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8364"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 1274,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esftn-1",
+        "elevation": 1261,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Fortuna (Murcia)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "esftn",
+        "source": "opera",
+        "start": "1998",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          1.8849,
+          41.4082
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8179"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 662,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esgld-1",
+        "elevation": 649,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Gelida (Barcelona)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "esgld",
+        "source": "opera",
+        "start": "1998",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.4778,
+          41.0116
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8200"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 793,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esgrm-1",
+        "elevation": 774,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Guadramiro (Salamanca)",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "esgrm",
+        "source": "opera",
+        "start": "2026",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          2.7851,
+          39.3798
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8308"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 126,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esllm-1",
+        "elevation": 113,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Llucmajor (Baleares)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "esllm",
+        "source": "opera",
+        "start": "2007",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -2.0821,
+          36.8324
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8489"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 498,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "esnjr-1",
+        "elevation": 486,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Nijar (Almeria)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "esnjr",
+        "source": "opera",
+        "start": "2000",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -0.5459,
+          41.7339
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8162"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 835,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "espdg-1",
+        "elevation": 822,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Perdiguera (Zaragoza)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "espdg",
+        "source": "opera",
+        "start": "1999",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.2853,
+          39.4288
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8262"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 667,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "essft-1",
+        "elevation": 652,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Sierra de Fuentes (Caceres)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "essft",
+        "source": "opera",
+        "start": "1994",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.3019,
+          43.4625
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8019"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 932,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "essls-1",
+        "elevation": 920,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Aguión (Asturias)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "essls",
+        "source": "opera",
+        "start": "1992",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -2.8419,
+          43.4033
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8081"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 625,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "essse-1",
+        "elevation": 576,
+        "end": null,
+        "frequency": 5.6,
+        "gain": 44.9,
+        "location": "Baquio (Vizcaya)",
+        "max_range": 240,
+        "polarization": "single",
+        "radar_id": "essse",
+        "source": "opera",
+        "start": "1993",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -3.7136,
+          40.1759
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8228"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 717,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Spain",
+        "datasets": [],
+        "deployment_id": "estjv-1",
+        "elevation": 704,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Torrejon de Velasco (Madrid)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "estjv",
+        "source": "opera",
+        "start": "1989",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          27.1081,
+          60.9039
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2954"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 139,
+        "band": "C",
+        "beamwidth": 0.97,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "fianj-1",
+        "elevation": 101,
+        "end": null,
+        "frequency": 5.638,
+        "gain": 46,
+        "location": "Anjalankoski",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "fianj",
+        "source": "opera",
+        "start": "1993",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.502,
+          61.8108
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.5,
+        "antenna_height": 175,
+        "band": "C",
+        "beamwidth": 0.92,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "fikan-1",
+        "elevation": 142,
+        "end": null,
+        "frequency": 5.646,
+        "gain": 45.8,
+        "location": "Kankaanpää",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "fikan",
+        "source": "opera",
+        "start": "2022",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          27.444,
+          68.4344
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.5,
+        "antenna_height": 463,
+        "band": "C",
+        "beamwidth": 0.93,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "fikau-1",
+        "elevation": 437,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 45.8,
+        "location": "Kaunispää",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "fikau",
+        "source": "opera",
+        "start": "2024",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          29.7977,
+          61.9069
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2995"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 174,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "fikes-1",
+        "elevation": 141,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45.6,
+        "location": "Kesälahti",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "fikes",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.6434,
+          60.1285
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2933"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 61,
+        "band": "C",
+        "beamwidth": 0.98,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "fikor-1",
+        "elevation": 35,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45.8,
+        "location": "Korpo",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "fikor",
+        "source": "opera",
+        "start": "1997",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          27.3815,
+          62.8626
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2918"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 268,
+        "band": "C",
+        "beamwidth": 0.94,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "fikuo-1",
+        "elevation": 239,
+        "end": null,
+        "frequency": 5.615,
+        "gain": 46.1,
+        "location": "Kuopio",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "fikuo",
+        "source": "opera",
+        "start": "1995",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.8969,
+          67.1391
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2840"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 533,
+        "band": "C",
+        "beamwidth": 0.98,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "filuo-1",
+        "elevation": 514,
+        "end": null,
+        "frequency": 5.618,
+        "gain": 45.6,
+        "location": "Luosto",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "filuo",
+        "source": "opera",
+        "start": "2000",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          29.4489,
+          63.8378
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.5,
+        "antenna_height": 323,
+        "band": "C",
+        "beamwidth": 0.99,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "finur-1",
+        "elevation": 294,
+        "end": null,
+        "frequency": 5.648,
+        "gain": 45.6,
+        "location": "Nurmes",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "finur",
+        "source": "opera",
+        "start": "2019",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.4401,
+          62.3045
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2775"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 271,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "fipet-1",
+        "elevation": 241,
+        "end": null,
+        "frequency": 5.628,
+        "gain": 45.9,
+        "location": "Petäjävesi",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "fipet",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.3189,
+          64.7749
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2870"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 118,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "fiuta-1",
+        "elevation": 85,
+        "end": null,
+        "frequency": 5.608,
+        "gain": 46,
+        "location": "Utajärvi",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "fiuta",
+        "source": "opera",
+        "start": "1997",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.4956,
+          60.5562
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.5,
+        "antenna_height": 181,
+        "band": "C",
+        "beamwidth": 0.94,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "fivih-1",
+        "elevation": 148,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 45.7,
+        "location": "Vihti",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "fivih",
+        "source": "opera",
+        "start": "2021",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.8209,
+          63.1048
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2925"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 200,
+        "band": "C",
+        "beamwidth": 0.97,
+        "country": "Finland",
+        "datasets": [],
+        "deployment_id": "fivim-1",
+        "elevation": 172,
+        "end": null,
+        "frequency": 5.639,
+        "gain": 46,
+        "location": "Vimpeli",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "fivim",
+        "source": "opera",
+        "start": "2005",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          1.8347,
+          50.136
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7005"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 83.6,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frabb-1",
+        "elevation": 71.1,
+        "end": null,
+        "frequency": 5.612,
+        "gain": 43.8,
+        "location": "Abbeville",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frabb",
+        "source": "opera",
+        "start": "2009",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.7005,
+          41.9531
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7760"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 784,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "fraja-1",
+        "elevation": 778,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 44,
+        "location": "Ajaccio",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "fraja",
+        "source": "opera",
+        "start": "2018",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          9.4964,
+          42.1298
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7774"
+        ],
+        "antenna_diameter": 6.4,
+        "antenna_height": 63.4,
+        "band": "S",
+        "beamwidth": 1.24,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frale-1",
+        "elevation": 50.1,
+        "end": null,
+        "frequency": 2.801,
+        "gain": 42.5,
+        "location": "Aléria",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frale",
+        "source": "opera",
+        "start": "2002",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          3.8118,
+          50.1283
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7083"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 208.8,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frave-1",
+        "elevation": 191.6,
+        "end": null,
+        "frequency": 5.628,
+        "gain": 43.8,
+        "location": "Avesnes",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frave",
+        "source": "opera",
+        "start": "2005",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.7759,
+          47.3552
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7274"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 607.2,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frbla-1",
+        "elevation": 592.1,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 43.8,
+        "location": "Blaisy-Haut",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frbla",
+        "source": "opera",
+        "start": "2006",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.7621,
+          44.323
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7569"
+        ],
+        "antenna_diameter": 6.4,
+        "antenna_height": 325,
+        "band": "S",
+        "beamwidth": 1.24,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frbol-1",
+        "elevation": 309.3,
+        "end": null,
+        "frequency": 2.804,
+        "gain": 42.5,
+        "location": "Bollène",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frbol",
+        "source": "opera",
+        "start": "1999",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -0.6919,
+          44.8315
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7510"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 70,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frbor-1",
+        "elevation": 46,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 43.8,
+        "location": "Bordeaux",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frbor",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          2.3595,
+          47.0586
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7255"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 173.5,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frbou-1",
+        "elevation": 162.2,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44,
+        "location": "Bourges",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frbou",
+        "source": "opera",
+        "start": "1987",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -0.1496,
+          48.9272
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7027"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 167.4,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frcae-1",
+        "elevation": 155.4,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 43.8,
+        "location": "Falaise",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frcae",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0.0656,
+          46.6986
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7336"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 174.4,
+        "band": "C",
+        "beamwidth": 0.98,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frche-1",
+        "elevation": 159.4,
+        "end": null,
+        "frequency": 5.637,
+        "gain": 43.8,
+        "location": "Cherves",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frche",
+        "source": "opera",
+        "start": "2005",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          6.3729,
+          43.2166
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7671"
+        ],
+        "antenna_diameter": 6.4,
+        "antenna_height": 653.7,
+        "band": "S",
+        "beamwidth": 1.3,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frcol-1",
+        "elevation": 640.5,
+        "end": null,
+        "frequency": 2.81,
+        "gain": 42.2,
+        "location": "Collobrières",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frcol",
+        "source": "opera",
+        "start": "2012",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          1.3697,
+          45.1044
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7436"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 360.3,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frgre-1",
+        "elevation": 350.6,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 43.8,
+        "location": "Grèzes",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frgre",
+        "source": "opera",
+        "start": "2011",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          3.7095,
+          45.2892
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7471"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 1143.4,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frlep-1",
+        "elevation": 1115.2,
+        "end": null,
+        "frequency": 5.637,
+        "gain": 43.8,
+        "location": "Sembadel",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frlep",
+        "source": "opera",
+        "start": "2013",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          6.5292,
+          44.0128
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7572"
+        ],
+        "antenna_diameter": 1.8,
+        "antenna_height": 1773,
+        "band": "X",
+        "beamwidth": 1.3,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frmau-1",
+        "elevation": 1772,
+        "end": null,
+        "frequency": 9.375,
+        "gain": 42,
+        "location": "Mont Maurel",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frmau",
+        "source": "opera",
+        "start": "2010",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          2.6096,
+          43.9905
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7637"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 678.7,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frmcl-1",
+        "elevation": 667.5,
+        "end": null,
+        "frequency": 5.644,
+        "gain": 43.8,
+        "location": "Montclar",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frmcl",
+        "source": "opera",
+        "start": "2005",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -0.6094,
+          43.6245
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7606"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 145.7,
+        "band": "C",
+        "beamwidth": 0.97,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frmom-1",
+        "elevation": 126.5,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45.5,
+        "location": "Momuy",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frmom",
+        "source": "opera",
+        "start": "2006",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          7.019,
+          47.3686
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7291"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 925.7,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frmtc-1",
+        "elevation": 912.9,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 43.8,
+        "location": "Montancy",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frmtc",
+        "source": "opera",
+        "start": "2007",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          6.5816,
+          48.7158
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7180"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 296.3,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frnan-1",
+        "elevation": 285.8,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 44,
+        "location": "Nancy",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frnan",
+        "source": "opera",
+        "start": "1984",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.5027,
+          43.8061
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7645"
+        ],
+        "antenna_diameter": 6.4,
+        "antenna_height": 78.1,
+        "band": "S",
+        "beamwidth": 1.3,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frnim-1",
+        "elevation": 71.1,
+        "end": null,
+        "frequency": 2.817,
+        "gain": 42.2,
+        "location": "Nîmes",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frnim",
+        "source": "opera",
+        "start": "2008",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.4453,
+          46.0678
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7381"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 919.8,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frniz-1",
+        "elevation": 907.8,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 44.2,
+        "location": "Saint Nizier",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frniz",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          2.865,
+          42.9184
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7745"
+        ],
+        "antenna_diameter": 6.4,
+        "antenna_height": 717,
+        "band": "S",
+        "beamwidth": 1.2,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "fropo-1",
+        "elevation": 701.9,
+        "end": null,
+        "frequency": 2.82,
+        "gain": 42.5,
+        "location": "Opoul",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "fropo",
+        "source": "opera",
+        "start": "2000",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -4.4298,
+          48.4609
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7108"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 110.8,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frpla-1",
+        "elevation": 96.5,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 43.8,
+        "location": "Plabennec",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frpla",
+        "source": "opera",
+        "start": "2012",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          1.3763,
+          43.5743
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7629"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 187.1,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frtou-1",
+        "elevation": 157.8,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 43.8,
+        "location": "Toulouse",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frtou",
+        "source": "opera",
+        "start": "2006",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          2.0083,
+          48.7746
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7145"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 190.2,
+        "band": "C",
+        "beamwidth": 0.98,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frtra-1",
+        "elevation": 166.5,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 43.8,
+        "location": "Trappes",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frtra",
+        "source": "opera",
+        "start": "2004",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -1.6563,
+          47.3374
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7223"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 80.9,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frtre-1",
+        "elevation": 68.8,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 44,
+        "location": "Treillères",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frtre",
+        "source": "opera",
+        "start": "1980",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.3093,
+          48.4621
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "7168"
+        ],
+        "antenna_diameter": 3.7,
+        "antenna_height": 164.8,
+        "band": "C",
+        "beamwidth": 1.1,
+        "country": "France",
+        "datasets": [],
+        "deployment_id": "frtro-1",
+        "elevation": 155.6,
+        "end": null,
+        "frequency": 5.636,
+        "gain": 43.8,
+        "location": "Arcis-sur-Aube",
+        "max_range": 256,
+        "polarization": "dual",
+        "radar_id": "frtro",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.3,
+          37.4312
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "16822"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 467,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Greece",
+        "datasets": [],
+        "deployment_id": "graig-1",
+        "elevation": 457,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 44.5,
+        "location": "Aigina",
+        "max_range": 300,
+        "polarization": "dual",
+        "radar_id": "graig",
+        "source": "opera",
+        "start": "2004",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          20.7528,
+          38.9166
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "16823"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 36,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Greece",
+        "datasets": [],
+        "deployment_id": "grakt-1",
+        "elevation": 3,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 44,
+        "location": "Aktio",
+        "max_range": 300,
+        "polarization": "single",
+        "radar_id": "grakt",
+        "source": "opera",
+        "start": "2006",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.2894,
+          37.9261
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "16682"
+        ],
+        "antenna_diameter": 2.4,
+        "antenna_height": 39,
+        "band": "C",
+        "beamwidth": 1.8,
+        "country": "Greece",
+        "datasets": [],
+        "deployment_id": "grand-1",
+        "elevation": 12,
+        "end": null,
+        "frequency": 5.618,
+        "gain": 40,
+        "location": "Andravida",
+        "max_range": 300,
+        "polarization": "single",
+        "radar_id": "grand",
+        "source": "opera",
+        "start": "1979",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.4404,
+          36.5993
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "16825"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 510,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Greece",
+        "datasets": [],
+        "deployment_id": "grast-1",
+        "elevation": 500,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 44,
+        "location": "Astypalaia",
+        "max_range": 300,
+        "polarization": "single",
+        "radar_id": "grast",
+        "source": "opera",
+        "start": "2007",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.4603,
+          39.6446
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "16648"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 105,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Greece",
+        "datasets": [],
+        "deployment_id": "grlar-1",
+        "elevation": 80,
+        "end": null,
+        "frequency": 2.708,
+        "gain": 37,
+        "location": "Larisa",
+        "max_range": 300,
+        "polarization": "single",
+        "radar_id": "grlar",
+        "source": "opera",
+        "start": "1980",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.9757,
+          40.5282
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "16622"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 30,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Greece",
+        "datasets": [],
+        "deployment_id": "grthe-1",
+        "elevation": 5,
+        "end": null,
+        "frequency": 2.816,
+        "gain": 37,
+        "location": "Thessaloniki",
+        "max_range": 300,
+        "polarization": "single",
+        "radar_id": "grthe",
+        "source": "opera",
+        "start": "1983",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.633,
+          40.9277
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "16824"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 39,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Greece",
+        "datasets": [],
+        "deployment_id": "grxri-1",
+        "elevation": 8,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 44,
+        "location": "Xrisoupoli",
+        "max_range": 300,
+        "polarization": "dual",
+        "radar_id": "grxri",
+        "source": "opera",
+        "start": "2006",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.8138,
+          37.9461
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "16821"
+        ],
+        "antenna_diameter": 2.4,
+        "antenna_height": 1031,
+        "band": "C",
+        "beamwidth": 1.8,
+        "country": "Greece",
+        "datasets": [],
+        "deployment_id": "grymi-1",
+        "elevation": 1025,
+        "end": null,
+        "frequency": 5.61,
+        "gain": 45,
+        "location": "Ymittos",
+        "max_range": 300,
+        "polarization": "single",
+        "radar_id": "grymi",
+        "source": "opera",
+        "start": "1978",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          17.2005,
+          45.8835
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "14256"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 280,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Croatia",
+        "datasets": [],
+        "deployment_id": "hrbil-1",
+        "elevation": 262,
+        "end": null,
+        "frequency": 5.615,
+        "gain": 45,
+        "location": "Bilogora",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "hrbil",
+        "source": "opera",
+        "start": "2022",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          15.3765,
+          44.0455
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "14000"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 208,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Croatia",
+        "datasets": [],
+        "deployment_id": "hrdeb-1",
+        "elevation": 193,
+        "end": null,
+        "frequency": 5.63,
+        "gain": 45,
+        "location": "Debeljak",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "hrdeb",
+        "source": "opera",
+        "start": "2022",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          14.1223,
+          45.0205
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.5,
+        "antenna_height": 553,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Croatia",
+        "datasets": [],
+        "deployment_id": "hrgol-1",
+        "elevation": 538,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Goli",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "hrgol",
+        "source": "opera",
+        "start": "2022",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          18.7033,
+          45.1592
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "14382"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 110,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Croatia",
+        "datasets": [],
+        "deployment_id": "hrgra-1",
+        "elevation": 92,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Gradište",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "hrgra",
+        "source": "opera",
+        "start": "2021",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          15.9683,
+          45.9078
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "14235"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 1030,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Croatia",
+        "datasets": [],
+        "deployment_id": "hrpun-1",
+        "elevation": 995,
+        "end": null,
+        "frequency": 5.628,
+        "gain": 45,
+        "location": "Puntijarka",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "hrpun",
+        "source": "opera",
+        "start": "2023",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          17.4783,
+          42.8944
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.5,
+        "antenna_height": 463,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Croatia",
+        "datasets": [],
+        "deployment_id": "hrulj-1",
+        "elevation": 445,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45.1,
+        "location": "Uljenje",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "hrulj",
+        "source": "opera",
+        "start": "2022",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          19.1817,
+          47.4294
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12843"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 161,
+        "band": "C",
+        "beamwidth": 0.94,
+        "country": "Hungary",
+        "datasets": [],
+        "deployment_id": "hubud-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45.6,
+        "location": "Budapest",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "hubud",
+        "source": "opera",
+        "start": "1999",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          18.3372,
+          46.1775
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12940"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 627,
+        "band": "C",
+        "beamwidth": 0.97,
+        "country": "Hungary",
+        "datasets": [],
+        "deployment_id": "huhar-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.635,
+        "gain": 44.5,
+        "location": "Harmashegy",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "huhar",
+        "source": "opera",
+        "start": "2021",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.8867,
+          47.9622
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12892"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 153,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Hungary",
+        "datasets": [],
+        "deployment_id": "hunap-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.61,
+        "gain": 45.1,
+        "location": "Napkor",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "hunap",
+        "source": "opera",
+        "start": "2003",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          17.0624,
+          46.6604
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12921"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 311,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Hungary",
+        "datasets": [],
+        "deployment_id": "hupog-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.61,
+        "gain": 46.1,
+        "location": "Poganyvar",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "hupog",
+        "source": "opera",
+        "start": "2005",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          20.4325,
+          46.6397
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12985"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 124,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Hungary",
+        "datasets": [],
+        "deployment_id": "husze-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.9,
+        "location": "Szentes",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "husze",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.2443,
+          53.4299
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3969"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 99,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Ireland",
+        "datasets": [],
+        "deployment_id": "iedub-1",
+        "elevation": 85,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45,
+        "location": "Dublin",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "iedub",
+        "source": "opera",
+        "start": "1991",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -8.9201,
+          52.6928
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3962"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 30,
+        "band": "C",
+        "beamwidth": 0.9,
+        "country": "Ireland",
+        "datasets": [],
+        "deployment_id": "iesha-1",
+        "elevation": 20,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 43,
+        "location": "Shannon",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "iesha",
+        "source": "opera",
+        "start": "2023",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -14.0618,
+          65.2658
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.2,
+        "antenna_height": 1090,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Iceland",
+        "datasets": [],
+        "deployment_id": "isbjo-1",
+        "elevation": 1083,
+        "end": null,
+        "frequency": 5.45,
+        "gain": 44.8,
+        "location": "Bjolfur",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "isbjo",
+        "source": "opera",
+        "start": "2023",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -15.0382,
+          65.0279
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.3,
+        "antenna_height": 698,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Iceland",
+        "datasets": [],
+        "deployment_id": "isegs-1",
+        "elevation": 693,
+        "end": null,
+        "frequency": 5.52,
+        "gain": 44,
+        "location": "Fljotsdalsheidi",
+        "max_range": 240,
+        "polarization": "single",
+        "radar_id": "isegs",
+        "source": "opera",
+        "start": "2012",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -22.6353,
+          64.0257
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.2,
+        "antenna_height": 48,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Iceland",
+        "datasets": [],
+        "deployment_id": "iskef-1",
+        "elevation": 34,
+        "end": null,
+        "frequency": 5.45,
+        "gain": 44.9,
+        "location": "Keflavik",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "iskef",
+        "source": "opera",
+        "start": "1991",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -20.268,
+          66.0557
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.2,
+        "antenna_height": 164,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Iceland",
+        "datasets": [],
+        "deployment_id": "isska-1",
+        "elevation": 156,
+        "end": null,
+        "frequency": 5.45,
+        "gain": 44.8,
+        "location": "Skagi",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "isska",
+        "source": "opera",
+        "start": "2022",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.2395,
+          55.609
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "26518"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 200,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Lithuania",
+        "datasets": [],
+        "deployment_id": "ltlau-1",
+        "elevation": 165,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Laukuva",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "ltlau",
+        "source": "opera",
+        "start": "2010",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.1067,
+          54.6262
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "26730"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 194,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Lithuania",
+        "datasets": [],
+        "deployment_id": "ltvil-1",
+        "elevation": 162,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 45,
+        "location": "Vilnius",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "ltvil",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.9897,
+          56.9143
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "26422"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 43.5,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Latvia",
+        "datasets": [],
+        "deployment_id": "lvrix-1",
+        "elevation": 5,
+        "end": null,
+        "frequency": 5.66,
+        "gain": 45,
+        "location": "Riga",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "lvrix",
+        "source": "opera",
+        "start": "2006",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          28.9509,
+          46.9324
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "33815"
+        ],
+        "antenna_diameter": null,
+        "antenna_height": 115,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Republic of Moldova",
+        "datasets": [],
+        "deployment_id": "mdchs-1",
+        "elevation": 84,
+        "end": null,
+        "frequency": 5.6246,
+        "gain": 45,
+        "location": "Chisinau",
+        "max_range": 360,
+        "polarization": "dual",
+        "radar_id": "mdchs",
+        "source": "opera",
+        "start": "2013",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          14.4748,
+          35.8529
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "16597"
+        ],
+        "antenna_diameter": 1.2,
+        "antenna_height": 100,
+        "band": "X",
+        "beamwidth": 1.8,
+        "country": "Malta",
+        "datasets": [],
+        "deployment_id": "mtgud-1",
+        "elevation": 96,
+        "end": null,
+        "frequency": 9.41,
+        "gain": 40,
+        "location": "Gudja",
+        "max_range": 200,
+        "polarization": "single",
+        "radar_id": "mtgud",
+        "source": "opera",
+        "start": "2013",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.1783,
+          52.1017
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6260"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 44,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Netherlands",
+        "datasets": [],
+        "deployment_id": "nldbl-1",
+        "elevation": 39,
+        "end": null,
+        "frequency": 5.647,
+        "gain": 43,
+        "location": "De Bilt",
+        "max_range": 320,
+        "polarization": "single",
+        "radar_id": "nldbl",
+        "source": "opera",
+        "start": "1981",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.7906,
+          52.9528
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "6234"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 55,
+        "band": "C",
+        "beamwidth": 0.92,
+        "country": "Netherlands",
+        "datasets": [],
+        "deployment_id": "nldhl-1",
+        "elevation": 52,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 45,
+        "location": "Den Helder",
+        "max_range": 320,
+        "polarization": "dual",
+        "radar_id": "nldhl",
+        "source": "opera",
+        "start": "2016",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.138,
+          51.8371
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.2,
+        "antenna_height": 25,
+        "band": "C",
+        "beamwidth": 0.905,
+        "country": "Netherlands",
+        "datasets": [],
+        "deployment_id": "nlhrw-1",
+        "elevation": 1,
+        "end": null,
+        "frequency": 5.633,
+        "gain": 45,
+        "location": "Herwijnen",
+        "max_range": 320,
+        "polarization": "dual",
+        "radar_id": "nlhrw",
+        "source": "opera",
+        "start": "2016",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          16.0028308,
+          69.2413612
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1018"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 441,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "noand-1",
+        "elevation": 435,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 44.4,
+        "location": "Andoya",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "noand",
+        "source": "opera",
+        "start": "2007",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          29.01838382,
+          70.51065196
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1079"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 474,
+        "band": "C",
+        "beamwidth": 0.94,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "nober-1",
+        "elevation": 454,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.4,
+        "location": "Berlevaag",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "nober",
+        "source": "opera",
+        "start": "2012",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.0895912,
+          59.8536988
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1405"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 102,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "nobml-1",
+        "elevation": 95,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.4,
+        "location": "Boemlo",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "nobml",
+        "source": "opera",
+        "start": "2002",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.442972,
+          70.605194
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1042"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 446.5,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "nohas-1",
+        "elevation": 437,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.4,
+        "location": "Hasvik",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "nohas",
+        "source": "opera",
+        "start": "2008",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          10.5273,
+          61.2318
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1377"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 1080.1,
+        "band": "C",
+        "beamwidth": 0.916,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "nohfj-1",
+        "elevation": 1064,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.4,
+        "location": "Hafjell",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "nohfj",
+        "source": "opera",
+        "start": "2016",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          7.16481,
+          58.360145
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1438"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 631,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "nohgb-1",
+        "elevation": 621.5,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.4,
+        "location": "Haegebostad",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "nohgb",
+        "source": "opera",
+        "start": "2016",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          10.56445226,
+          59.62720765
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1498"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 362.7,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "nohur-1",
+        "elevation": 346.7,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 44.4,
+        "location": "Hurum",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "nohur",
+        "source": "opera",
+        "start": "2010",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          10.2039034,
+          63.6905143
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1247"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 616,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "norsa-1",
+        "elevation": 607,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.4,
+        "location": "Rissa",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "norsa",
+        "source": "opera",
+        "start": "2018",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.4397591,
+          69.2186047
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.2,
+        "antenna_height": 604.1,
+        "band": "C",
+        "beamwidth": 0.94,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "norsg-1",
+        "elevation": 587,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.4,
+        "location": "Rassegalvarri",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "norsg",
+        "source": "opera",
+        "start": "2022",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.09889,
+          67.53044
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1104"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 17,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "norst-1",
+        "elevation": 2.5,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 44.4,
+        "location": "Rost",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "norst",
+        "source": "opera",
+        "start": "2004",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          11.9925139,
+          65.2198595
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1136"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 315,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "nosmn-1",
+        "elevation": 302,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 44.4,
+        "location": "Soemna",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "nosmn",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.127454,
+          62.1870755
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "1206"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 508,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Norway",
+        "datasets": [],
+        "deployment_id": "nosta-1",
+        "elevation": 496,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 44.4,
+        "location": "Stad",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "nosta",
+        "source": "opera",
+        "start": "2009/2026",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          20.083228,
+          50.3942
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12568"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 434.4,
+        "band": "C",
+        "beamwidth": 0.996,
+        "country": "Poland",
+        "datasets": [],
+        "deployment_id": "plbrz-1",
+        "elevation": 383.4,
+        "end": null,
+        "frequency": 5.66,
+        "gain": 45.5,
+        "location": "Brzuchania",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "plbrz",
+        "source": "opera",
+        "start": "2002",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          18.2718,
+          54.5009
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12141"
+        ],
+        "antenna_diameter": null,
+        "antenna_height": 261,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Poland",
+        "datasets": [],
+        "deployment_id": "plgdy-1",
+        "elevation": 226,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 45,
+        "location": "Gdynia-Szemud",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "plgdy",
+        "source": "opera",
+        "start": "2022",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          18.1532,
+          50.4639
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12538"
+        ],
+        "antenna_diameter": null,
+        "antenna_height": 433,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Poland",
+        "datasets": [],
+        "deployment_id": "plgsa-1",
+        "elevation": 386,
+        "end": null,
+        "frequency": 5.634,
+        "gain": 45,
+        "location": "Góra Św. Anny",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "plgsa",
+        "source": "opera",
+        "start": "2022",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          20.9611,
+          52.4053
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12374"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 122.3,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Poland",
+        "datasets": [],
+        "deployment_id": "plleg-1",
+        "elevation": 93.3,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 45.2,
+        "location": "Legionowo",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "plleg",
+        "source": "opera",
+        "start": "2002",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          16.0395,
+          50.8925
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12544"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 691.95,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Poland",
+        "datasets": [],
+        "deployment_id": "plpas-1",
+        "elevation": 668.8,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 45.2,
+        "location": "Pastewnik",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "plpas",
+        "source": "opera",
+        "start": "2000",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          16.797,
+          52.4133
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12331"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 123.3,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Poland",
+        "datasets": [],
+        "deployment_id": "plpoz-1",
+        "elevation": 88.3,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 45.2,
+        "location": "Poznań",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "plpoz",
+        "source": "opera",
+        "start": "2003",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          18.7251,
+          50.1513
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12514"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 357.1,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Poland",
+        "datasets": [],
+        "deployment_id": "plram-1",
+        "elevation": 321,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 45.2,
+        "location": "Ramża",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "plram",
+        "source": "opera",
+        "start": "1995",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.037,
+          50.1141
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12579"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 241.1,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Poland",
+        "datasets": [],
+        "deployment_id": "plrze-1",
+        "elevation": 211.1,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 45.2,
+        "location": "Rzeszów",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "plrze",
+        "source": "opera",
+        "start": "2003",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          15.8368,
+          53.7958
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12220"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 146.6,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Poland",
+        "datasets": [],
+        "deployment_id": "plswi-1",
+        "elevation": 116.6,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 45.2,
+        "location": "Świdwin",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "plswi",
+        "source": "opera",
+        "start": "2003",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.4121,
+          53.8565
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "12276"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 237,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Poland",
+        "datasets": [],
+        "deployment_id": "pluzr-1",
+        "elevation": 202,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 45.2,
+        "location": "Uzranki",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "pluzr",
+        "source": "opera",
+        "start": "2023",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -7.953,
+          37.3041
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8553"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 616,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Portugal",
+        "datasets": [],
+        "deployment_id": "ptfar-1",
+        "elevation": 587,
+        "end": null,
+        "frequency": 5.63,
+        "gain": 45.2,
+        "location": "Loulé/Cavalos do Caldeirão",
+        "max_range": 300,
+        "polarization": "dual",
+        "radar_id": "ptfar",
+        "source": "opera",
+        "start": "2023",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -31.22,
+          39.4634
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8517"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 944.96,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Portugal",
+        "datasets": [],
+        "deployment_id": "ptflr-1",
+        "elevation": 913,
+        "end": null,
+        "frequency": 5.61,
+        "gain": 45.2,
+        "location": "Flores/Morro Alto",
+        "max_range": 300,
+        "polarization": "dual",
+        "radar_id": "ptflr",
+        "source": "opera",
+        "start": "2025",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -8.4001,
+          39.0714
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8550"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 193,
+        "band": "C",
+        "beamwidth": 0.97,
+        "country": "Portugal",
+        "datasets": [],
+        "deployment_id": "ptlis-1",
+        "elevation": 173,
+        "end": null,
+        "frequency": 5.64,
+        "gain": 45.2,
+        "location": "Coruche/Cruz do Leão",
+        "max_range": 300,
+        "polarization": "dual",
+        "radar_id": "ptlis",
+        "source": "opera",
+        "start": "2023",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -8.2797,
+          40.845
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8556"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 1097,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Portugal",
+        "datasets": [],
+        "deployment_id": "ptprt-1",
+        "elevation": 1047,
+        "end": null,
+        "frequency": 5.63,
+        "gain": 45,
+        "location": "Arouca/Pico do Gralheiro",
+        "max_range": 300,
+        "polarization": "dual",
+        "radar_id": "ptprt",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -16.3838,
+          33.0377
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8525"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 274.2,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Portugal",
+        "datasets": [],
+        "deployment_id": "ptpst-1",
+        "elevation": 236,
+        "end": null,
+        "frequency": 5.61,
+        "gain": 44.5,
+        "location": "Porto Santo/Pico do Espigão",
+        "max_range": 300,
+        "polarization": "dual",
+        "radar_id": "ptpst",
+        "source": "opera",
+        "start": "2017",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -25.75158,
+          37.81913
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8518"
+        ],
+        "antenna_diameter": 4.1,
+        "antenna_height": 858,
+        "band": "C",
+        "beamwidth": 0.96,
+        "country": "Portugal",
+        "datasets": [],
+        "deployment_id": "ptsmg-1",
+        "elevation": 816,
+        "end": null,
+        "frequency": 5.63,
+        "gain": 45.2,
+        "location": "São Miguel/Pico Santos de Cima",
+        "max_range": 300,
+        "polarization": "dual",
+        "radar_id": "ptsmg",
+        "source": "opera",
+        "start": "2025",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -27.3208,
+          38.7302
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "8516"
+        ],
+        "antenna_diameter": 4.5,
+        "antenna_height": 1039,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Portugal",
+        "datasets": [],
+        "deployment_id": "pttrc-1",
+        "elevation": 1016,
+        "end": null,
+        "frequency": 5.62,
+        "gain": 45,
+        "location": "Terceira/ Santa Barbara",
+        "max_range": 300,
+        "polarization": "dual",
+        "radar_id": "pttrc",
+        "source": "opera",
+        "start": "2020",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          27.58255,
+          47.01184
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "15093"
+        ],
+        "antenna_diameter": 8.4,
+        "antenna_height": 454,
+        "band": "S",
+        "beamwidth": 0.97,
+        "country": "Romania",
+        "datasets": [],
+        "deployment_id": "robar-1",
+        "elevation": 408,
+        "end": null,
+        "frequency": 2.902,
+        "gain": 44.8,
+        "location": "Barnova",
+        "max_range": 230,
+        "polarization": "dual",
+        "radar_id": "robar",
+        "source": "opera",
+        "start": "2024",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.22523,
+          46.36022
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "15166"
+        ],
+        "antenna_diameter": 8.4,
+        "antenna_height": 567,
+        "band": "S",
+        "beamwidth": 0.98,
+        "country": "Romania",
+        "datasets": [],
+        "deployment_id": "robob-1",
+        "elevation": 531,
+        "end": null,
+        "frequency": 2.935,
+        "gain": 44.8,
+        "location": "Bobohalma",
+        "max_range": 230,
+        "polarization": "dual",
+        "radar_id": "robob",
+        "source": "opera",
+        "start": "2024",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.077346,
+          44.512667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "15438"
+        ],
+        "antenna_diameter": 8.4,
+        "antenna_height": 133,
+        "band": "S",
+        "beamwidth": 0.97,
+        "country": "Romania",
+        "datasets": [],
+        "deployment_id": "robuc-1",
+        "elevation": 95,
+        "end": null,
+        "frequency": 2.925,
+        "gain": 44.6,
+        "location": "Bucuresti",
+        "max_range": 230,
+        "polarization": "dual",
+        "radar_id": "robuc",
+        "source": "opera",
+        "start": "2024",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.86743,
+          44.31029
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "15451"
+        ],
+        "antenna_diameter": 8.4,
+        "antenna_height": 218.5,
+        "band": "S",
+        "beamwidth": 0.96,
+        "country": "Romania",
+        "datasets": [],
+        "deployment_id": "rocra-1",
+        "elevation": 196,
+        "end": null,
+        "frequency": 2.902,
+        "gain": 44.8,
+        "location": "Craiova",
+        "max_range": 230,
+        "polarization": "dual",
+        "radar_id": "rocra",
+        "source": "opera",
+        "start": "2024",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          28.25059,
+          44.24336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "15461"
+        ],
+        "antenna_diameter": 8.4,
+        "antenna_height": 112,
+        "band": "S",
+        "beamwidth": 0.94,
+        "country": "Romania",
+        "datasets": [],
+        "deployment_id": "romed-1",
+        "elevation": 68,
+        "end": null,
+        "frequency": 2.955,
+        "gain": 44.6,
+        "location": "Medgidia",
+        "max_range": 230,
+        "polarization": "dual",
+        "radar_id": "romed",
+        "source": "opera",
+        "start": "2024",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.942893,
+          47.092181
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "15077"
+        ],
+        "antenna_diameter": 8.4,
+        "antenna_height": 246,
+        "band": "S",
+        "beamwidth": 0.93,
+        "country": "Romania",
+        "datasets": [],
+        "deployment_id": "roora-1",
+        "elevation": 210,
+        "end": null,
+        "frequency": 2.955,
+        "gain": 44.6,
+        "location": "Oradea",
+        "max_range": 230,
+        "polarization": "dual",
+        "radar_id": "roora",
+        "source": "opera",
+        "start": "2024",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.257725,
+          45.77174
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "15256"
+        ],
+        "antenna_diameter": 8.4,
+        "antenna_height": 145,
+        "band": "S",
+        "beamwidth": 0.95,
+        "country": "Romania",
+        "datasets": [],
+        "deployment_id": "rotim-1",
+        "elevation": 103,
+        "end": null,
+        "frequency": 2.925,
+        "gain": 44.6,
+        "location": "Timisoara",
+        "max_range": 230,
+        "polarization": "dual",
+        "radar_id": "rotim",
+        "source": "opera",
+        "start": "2024",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.0478,
+          43.9971
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13380"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 569,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rsbes-1",
+        "elevation": 552,
+        "end": null,
+        "frequency": 2.94,
+        "gain": 37,
+        "location": "Besnjaja",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "rsbes",
+        "source": "opera",
+        "start": "1979",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          20.5284,
+          44.2984
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13276"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 714,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rsbuk-1",
+        "elevation": 692,
+        "end": null,
+        "frequency": 2.98,
+        "gain": 37,
+        "location": "Bukulja",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "rsbuk",
+        "source": "opera",
+        "start": "1979",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.9645,
+          44.1299
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13289"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 1051,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rscrn-1",
+        "elevation": 1034,
+        "end": null,
+        "frequency": 2.83,
+        "gain": 37,
+        "location": "Crni vrh",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "rscrn",
+        "source": "opera",
+        "start": "1980",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          19.8109,
+          45.1573
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13169"
+        ],
+        "antenna_diameter": 6.1,
+        "antenna_height": 530,
+        "band": "S",
+        "beamwidth": 1.3,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rsfrg-1",
+        "elevation": 496,
+        "end": null,
+        "frequency": 2.82,
+        "gain": 42.3,
+        "location": "Fruska gora",
+        "max_range": 400,
+        "polarization": "dual",
+        "radar_id": "rsfrg",
+        "source": "opera",
+        "start": "2002",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.4436,
+          43.3913
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13386"
+        ],
+        "antenna_diameter": 6.4,
+        "antenna_height": 1522,
+        "band": "S",
+        "beamwidth": 1.15,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rsjas-1",
+        "elevation": 1483.4,
+        "end": null,
+        "frequency": 2.86,
+        "gain": 42.4,
+        "location": "Jastrebac",
+        "max_range": 400,
+        "polarization": "dual",
+        "radar_id": "rsjas",
+        "source": "opera",
+        "start": "2013",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.2527,
+          43.6227
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13385"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 421,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rskru-1",
+        "elevation": 404,
+        "end": null,
+        "frequency": 2.98,
+        "gain": 37,
+        "location": "Krusevac",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "rskru",
+        "source": "opera",
+        "start": "1979",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.9467,
+          42.7908
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13490"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 1456,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rskuk-1",
+        "elevation": 1439,
+        "end": null,
+        "frequency": 2.98,
+        "gain": 37,
+        "location": "Kukavica",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "rskuk",
+        "source": "opera",
+        "start": "1985",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.9474,
+          43.4041
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13390"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 824,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rsnis-1",
+        "elevation": 807,
+        "end": null,
+        "frequency": 2.83,
+        "gain": 37,
+        "location": "Nis",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "rsnis",
+        "source": "opera",
+        "start": "1982",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.337,
+          44.3256
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13283"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 297,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rspet-1",
+        "elevation": 280,
+        "end": null,
+        "frequency": 2.92,
+        "gain": 37,
+        "location": "Petrovac",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "rspet",
+        "source": "opera",
+        "start": "1982",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          20.7707,
+          45.1876
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13176"
+        ],
+        "antenna_diameter": 6.1,
+        "antenna_height": 135.1,
+        "band": "S",
+        "beamwidth": 1.3,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rssam-1",
+        "elevation": 110,
+        "end": null,
+        "frequency": 2.78,
+        "gain": 42.3,
+        "location": "Samos",
+        "max_range": 400,
+        "polarization": "single",
+        "radar_id": "rssam",
+        "source": "opera",
+        "start": "2000",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          19.9733,
+          43.2614
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13372"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 1259,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rssje-1",
+        "elevation": 1242,
+        "end": null,
+        "frequency": 2.98,
+        "gain": 37,
+        "location": "Sjenica",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "rssje",
+        "source": "opera",
+        "start": "1984",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          19.8403,
+          43.8874
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13368"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 844,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rsuzi-1",
+        "elevation": 827,
+        "end": null,
+        "frequency": 2.94,
+        "gain": 37,
+        "location": "Uzice",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "rsuzi",
+        "source": "opera",
+        "start": "1979",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          19.9181,
+          44.3741
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "13270"
+        ],
+        "antenna_diameter": 4,
+        "antenna_height": 395,
+        "band": "S",
+        "beamwidth": 2,
+        "country": "Serbia",
+        "datasets": [],
+        "deployment_id": "rsval-1",
+        "elevation": 378,
+        "end": null,
+        "frequency": 2.89,
+        "gain": 37,
+        "location": "Valjevo",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "rsval",
+        "source": "opera",
+        "start": "1979",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.851691,
+          56.367452
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2606"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 209.2,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "seang-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Ängelholm",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "seang",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          15.936496,
+          58.105907
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2570"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 222.4,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "seatv-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Åtvidaberg (Vilebo)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "seatv",
+        "source": "opera",
+        "start": "2019",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          17.583337,
+          59.61102
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.2,
+        "antenna_height": 82.9,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "sebaa-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Bålsta",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "sebaa",
+        "source": "opera",
+        "start": "2019",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          18.400084,
+          57.303467
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2588"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 85.3,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "sehem-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Hemse (Ase)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "sehem",
+        "source": "opera",
+        "start": "2017",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          16.714434,
+          61.577112
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2334"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 389.3,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "sehuv-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Hudiksvall",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "sehuv",
+        "source": "opera",
+        "start": "2017",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          15.610225,
+          56.295542
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2666"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 131.9,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "sekaa-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Karlskrona",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "sekaa",
+        "source": "opera",
+        "start": "2018",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          20.617791,
+          67.708758
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2032"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 647.2,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "sekrn-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.61,
+        "gain": 44.3,
+        "location": "Kiruna",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "sekrn",
+        "source": "opera",
+        "start": "2020",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          14.877571,
+          60.723043
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2430"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 456.8,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "selek-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Leksand",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "selek",
+        "source": "opera",
+        "start": "2017",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          21.864993,
+          65.430886
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2092"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 68.5,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "sella-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Luleå (Rosvik)",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "sella",
+        "source": "opera",
+        "start": "2018",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          18.401882,
+          63.63947
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2262"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 522.4,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "seoer-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Örnsköldsvik",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "seoer",
+        "source": "opera",
+        "start": "2017",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          14.759105,
+          63.295079
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2200"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 466.3,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "seosd-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Östersund",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "seosd",
+        "source": "opera",
+        "start": "2016",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.826024,
+          58.255645
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "2600"
+        ],
+        "antenna_diameter": 4.2,
+        "antenna_height": 163.6,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "Sweden",
+        "datasets": [],
+        "deployment_id": "sevax-1",
+        "elevation": null,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 44.3,
+        "location": "Vara",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "sevax",
+        "source": "opera",
+        "start": "2016",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          15.285,
+          46.068
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "14024"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 950,
+        "band": "C",
+        "beamwidth": 1.2,
+        "country": "Slovenia",
+        "datasets": [],
+        "deployment_id": "silis-1",
+        "elevation": 944,
+        "end": null,
+        "frequency": 5.623,
+        "gain": 43,
+        "location": "Lisca",
+        "max_range": 250,
+        "polarization": "single",
+        "radar_id": "silis",
+        "source": "opera",
+        "start": "2006",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          14.2283,
+          46.098
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [],
+        "antenna_diameter": 4.5,
+        "antenna_height": 1043,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Slovenia",
+        "datasets": [],
+        "deployment_id": "sipas-1",
+        "elevation": 1020,
+        "end": null,
+        "frequency": 5.633,
+        "gain": 45,
+        "location": "Pasja ravan",
+        "max_range": 250,
+        "polarization": "dual",
+        "radar_id": "sipas",
+        "source": "opera",
+        "start": "2014",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          17.1524,
+          48.2556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "11812"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 600,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Slovakia",
+        "datasets": [],
+        "deployment_id": "skjav-1",
+        "elevation": 585,
+        "end": null,
+        "frequency": 5.605,
+        "gain": 45,
+        "location": "Maly Javornik",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "skjav",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          20.9873,
+          48.7827
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "11958"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 1256,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Slovakia",
+        "datasets": [],
+        "deployment_id": "skkoj-1",
+        "elevation": 1240,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 45,
+        "location": "Kojsovska hola",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "skkoj",
+        "source": "opera",
+        "start": "2015",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          19.2494,
+          49.2717
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "11887"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 1425,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Slovakia",
+        "datasets": [],
+        "deployment_id": "skkub-1",
+        "elevation": 1405,
+        "end": null,
+        "frequency": 5.63,
+        "gain": 45,
+        "location": "Kubinska hola",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "skkub",
+        "source": "opera",
+        "start": "2016",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          19.2573,
+          48.2404
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "11923"
+        ],
+        "antenna_diameter": 4.3,
+        "antenna_height": 661,
+        "band": "C",
+        "beamwidth": 0.95,
+        "country": "Slovakia",
+        "datasets": [],
+        "deployment_id": "sklaz-1",
+        "elevation": 619,
+        "end": null,
+        "frequency": 5.615,
+        "gain": 45,
+        "location": "Spani laz",
+        "max_range": 240,
+        "polarization": "dual",
+        "radar_id": "sklaz",
+        "source": "opera",
+        "start": "2016",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.3429,
+          54.502
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3918"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 41,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukcas-1",
+        "elevation": 23,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 43,
+        "location": "Castor Bay",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukcas",
+        "source": "opera",
+        "start": "1985",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -0.5302,
+          51.6895
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3675"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 153,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukche-1",
+        "elevation": 138,
+        "end": null,
+        "frequency": 5.622,
+        "gain": 43,
+        "location": "Chenies",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukche",
+        "source": "opera",
+        "start": "1984",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -2.5954,
+          52.3986
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3523"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 529,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukcle-1",
+        "elevation": 505,
+        "end": null,
+        "frequency": 5.608,
+        "gain": 43,
+        "location": "Clee Hill",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukcle",
+        "source": "opera",
+        "start": "1993",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -3.4521,
+          50.9639
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3842"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 302,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukcob-1",
+        "elevation": 282,
+        "end": null,
+        "frequency": 5.609,
+        "gain": 43,
+        "location": "Cobbacombe Cross",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukcob",
+        "source": "opera",
+        "start": "1993",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -4.4446,
+          51.9798
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3601"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 337,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukcyg-1",
+        "elevation": 323,
+        "end": null,
+        "frequency": 5.633,
+        "gain": 43,
+        "location": "Crug y Gorllwyn",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukcyg",
+        "source": "opera",
+        "start": "1989",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -1.6534,
+          51.0307
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3859"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 180,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukdea-1",
+        "elevation": 155,
+        "end": null,
+        "frequency": 5.627,
+        "gain": 43,
+        "location": "Dean Hill",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukdea",
+        "source": "opera",
+        "start": "2005",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -2.0367,
+          57.4304
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3086"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 186,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukdud-1",
+        "elevation": 173,
+        "end": null,
+        "frequency": 5.624,
+        "gain": 43,
+        "location": "Hill Of Dudwick",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukdud",
+        "source": "opera",
+        "start": "1991",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -2.2892,
+          53.7548
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3331"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 402,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukham-1",
+        "elevation": 396,
+        "end": null,
+        "frequency": 5.643,
+        "gain": 43,
+        "location": "Hameldon Hill",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukham",
+        "source": "opera",
+        "start": "1979",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -4.2171,
+          56.018
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3142"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 558,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukhhd-1",
+        "elevation": 550,
+        "end": null,
+        "frequency": 5.624,
+        "gain": 43,
+        "location": "Holehead",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukhhd",
+        "source": "opera",
+        "start": "2007",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -1.4746,
+          54.8034
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3253"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 174,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukhmy-1",
+        "elevation": 161,
+        "end": null,
+        "frequency": 5.628,
+        "gain": 43,
+        "location": "High Moorsley",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukhmy",
+        "source": "opera",
+        "start": "2008",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -0.5594,
+          53.3347
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3375"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 86,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "uking-1",
+        "elevation": 66,
+        "end": null,
+        "frequency": 5.624,
+        "gain": 43,
+        "location": "Ingham",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "uking",
+        "source": "opera",
+        "start": "1987",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -2.2239,
+          49.1772
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3897"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 85,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukjer-1",
+        "elevation": 67,
+        "end": null,
+        "frequency": 5.625,
+        "gain": 43,
+        "location": "Jersey",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukjer",
+        "source": "opera",
+        "start": "1990",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.1821,
+          58.2117
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3018"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 98,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "uklew-1",
+        "elevation": 84,
+        "end": null,
+        "frequency": 5.624,
+        "gain": 43,
+        "location": "Druim A'Starraig",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "uklew",
+        "source": "opera",
+        "start": "1991",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -3.3118,
+          56.2148
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3159"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 462,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukmun-1",
+        "elevation": 445,
+        "end": null,
+        "frequency": 5.643,
+        "gain": 43,
+        "location": "Munduff Hill",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukmun",
+        "source": "opera",
+        "start": "2008",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -5.223,
+          50.0034
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3813"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 103,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukpre-1",
+        "elevation": 88,
+        "end": null,
+        "frequency": 5.645,
+        "gain": 43,
+        "location": "Predannack",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukpre",
+        "source": "opera",
+        "start": "1986",
+        "type": "weather"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0.6043,
+          51.2948
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "alt_codes": [
+          "3771"
+        ],
+        "antenna_diameter": 3.66,
+        "antenna_height": 222,
+        "band": "C",
+        "beamwidth": 1,
+        "country": "United Kingdom",
+        "datasets": [],
+        "deployment_id": "ukthu-1",
+        "elevation": 197,
+        "end": null,
+        "frequency": 5.63,
+        "gain": 45,
+        "location": "Thurnham",
+        "max_range": 255,
+        "polarization": "dual",
+        "radar_id": "ukthu",
+        "source": "opera",
+        "start": "2006",
+        "type": "weather"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}
