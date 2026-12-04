@@ -21,10 +21,10 @@ jobs:
   harvest:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           token: ${{ env.GH_TOKEN }}
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
       - run: cp data/v1/registry.json "$RUNNER_TEMP/old.json"
       - run: uv run python -m registry.build
       - name: Open or update the pull request

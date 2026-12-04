@@ -58,6 +58,17 @@ Two settings are needed on the repository:
   access to contents and pull requests. Without it the harvest still opens its
   pull request, but the `Test` workflow does not run on it.
 
+## Publication
+
+Every merge to `main` that changes `data/` publishes the folder to GitHub
+Pages (the `Publish` workflow). The registry is served at:
+
+    https://aloftdata.github.io/registry/v1/registry.json
+
+Any website can load it. A change can take about ten minutes to show, because
+GitHub Pages caches files. The repository's Pages source must be "GitHub
+Actions" (Settings, Pages).
+
 ## Usage
 
 With [uv](https://docs.astral.sh/uv/):

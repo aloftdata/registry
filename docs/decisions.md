@@ -14,3 +14,8 @@
 **What:** A scheduled workflow rebuilds the registry and, when the file changed, force-pushes one commit to the `harvest` branch and opens or updates a single pull request whose text lists the changes in words; a person merges it.
 **Why:** Every change to the published data is reviewed and in the history, and an unmerged change does not pile up one pull request per night.
 **Rejected:** A new pull request per night; auto-merge from day one (to revisit once the checks have proven themselves); a third-party pull request action (`gh` is on the runner).
+
+## 2026-12-04 - Publish the data folder on GitHub Pages
+**What:** Each merge to `main` that changes `data/` deploys the folder to Pages; the widget loads `/v1/registry.json` from there.
+**Why:** An address that does not depend on the repository's layout or branch, updated only by reviewed merges.
+**Rejected:** Loading the file from raw.githubusercontent.com or jsDelivr: no workflow, but the address is tied to the repo layout.

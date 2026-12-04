@@ -1,0 +1,33 @@
+name: Publish
+
+# Publishes the data folder to GitHub Pages, so that data/v1/registry.json is
+# served at https://aloftdata.github.io/registry/v1/registry.json.
+on:
+  push:
+    branches: [main]
+    paths: [data/**, .github/workflows/publish.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Two merges in a row: let the running publication finish, then run the last.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}v1/registry.json
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: data
+      - id: deployment
+        uses: actions/deploy-pages@v5
