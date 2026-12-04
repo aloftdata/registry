@@ -3,39 +3,6 @@
     {
       "geometry": {
         "coordinates": [
-          5.4054,
-          51.0702
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "alt_codes": [
-          "6475"
-        ],
-        "antenna_diameter": 4.2,
-        "antenna_height": 144,
-        "band": "C",
-        "beamwidth": 0.948,
-        "country": "Belgium",
-        "datasets": [],
-        "deployment_id": "behel-1",
-        "elevation": 74,
-        "end": null,
-        "frequency": 5.588,
-        "gain": 43,
-        "location": "Helchteren",
-        "max_range": 200,
-        "polarization": "dual",
-        "radar_id": "behel",
-        "source": "opera",
-        "start": "2018",
-        "type": "weather"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
           3.0641,
           51.1919
         ],
@@ -52,7 +19,7 @@
         "country": "Belgium",
         "datasets": [],
         "deployment_id": "bejab-1",
-        "elevation": 4,
+        "elevation": 1,
         "end": null,
         "frequency": 5.605,
         "gain": 45,
