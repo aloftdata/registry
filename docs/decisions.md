@@ -9,3 +9,8 @@
 **What:** The build writes `data/v1/registry.json`, which is committed; `registry/check.py` compares a pull request's file with the one on `main` (more than 5 deployments gone, a move over 1 km, a country change) and a test workflow runs it with the unit tests.
 **Why:** Changes to the published data go through pull requests, as the master plan asks, so each one is reviewable and in the history.
 **Rejected:** Publishing straight from the nightly job without committing (no review, no history).
+
+## 2026-12-04 - Nightly harvest as one standing pull request
+**What:** A scheduled workflow rebuilds the registry and, when the file changed, force-pushes one commit to the `harvest` branch and opens or updates a single pull request whose text lists the changes in words; a person merges it.
+**Why:** Every change to the published data is reviewed and in the history, and an unmerged change does not pile up one pull request per night.
+**Rejected:** A new pull request per night; auto-merge from day one (to revisit once the checks have proven themselves); a third-party pull request action (`gh` is on the runner).

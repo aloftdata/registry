@@ -42,6 +42,22 @@ a request to look, not a verdict: when the change is real, merge anyway.
 Rows of the OPERA database without an ODIM code or without a position are
 left out.
 
+## Nightly harvest
+
+Every night, and on a manual run, the `Harvest` workflow rebuilds the registry
+from its sources. When the result differs from the file on `main`, it opens a
+pull request from the `harvest` branch, or updates the one already open. The
+pull request's text lists what was added, removed and changed, with anything
+the sanity checks flag at the top. Nothing is merged automatically.
+
+Two settings are needed on the repository:
+
+- "Allow GitHub Actions to create and approve pull requests" (Settings,
+  Actions, General).
+- A secret `HARVEST_TOKEN`: a GitHub App or fine-grained token with write
+  access to contents and pull requests. Without it the harvest still opens its
+  pull request, but the `Test` workflow does not run on it.
+
 ## Usage
 
 With [uv](https://docs.astral.sh/uv/):
@@ -50,6 +66,7 @@ With [uv](https://docs.astral.sh/uv/):
 uv run python -m registry.build
 uv run pytest
 uv run python -m registry.check old.json data/v1/registry.json
+uv run python -m registry.summary old.json data/v1/registry.json
 ```
 
 The tests run on a saved sample of each source (`tests/data/`), never on the

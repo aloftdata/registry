@@ -1,0 +1,51 @@
+name: Harvest
+
+# Rebuilds the registry from its sources. When the result differs from the file
+# on main, opens a pull request with the new file, or updates the open one.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+env:
+  # A pull request opened with the default token does not start the Test
+  # workflow. With a HARVEST_TOKEN secret (a GitHub App or fine-grained token
+  # with contents and pull requests write access), it does.
+  GH_TOKEN: ${{ secrets.HARVEST_TOKEN || github.token }}
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ env.GH_TOKEN }}
+      - uses: astral-sh/setup-uv@v5
+      - run: cp data/v1/registry.json "$RUNNER_TEMP/old.json"
+      - run: uv run python -m registry.build
+      - name: Open or update the pull request
+        run: |
+          # ponytail: if the sources go back to what main has while a harvest
+          # pull request is open, that pull request stays open and stale.
+          # Close it here if that ever happens in practice.
+          if git diff --quiet -- data; then
+            echo "The registry is unchanged."
+            exit 0
+          fi
+          uv run python -m registry.summary "$RUNNER_TEMP/old.json" data/v1/registry.json > "$RUNNER_TEMP/body.md"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Always main plus one commit: the pull request never falls behind.
+          git checkout -B harvest
+          git commit --quiet --message "Update the registry from its sources" -- data
+          git push --force origin harvest
+          if [ "$(gh pr view harvest --json state --jq .state 2>/dev/null)" = "OPEN" ]; then
+            gh pr edit harvest --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --base main --head harvest \
+              --title "Update the registry from its sources" --body-file "$RUNNER_TEMP/body.md"
+          fi
